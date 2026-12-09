@@ -1,0 +1,17 @@
+{
+  "name": "01-customer-support",
+  "version": "1.0.0",
+  "description": "AI Customer Support Assistant built with Express and the native Google Gemini SDK",
+  "type": "module",
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "node --watch src/server.js",
+    "test": "node --test tests/*.test.js"
+  },
+  "dependencies": {
+    "@google/genai": "^3.6.0",
+    "dotenv": "^18.0.10",
+    "express": "^5.3.0"
+  }
+}
